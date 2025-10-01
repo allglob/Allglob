@@ -1,0 +1,156 @@
+/* === General Reset === */
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+  }
+  
+  .main-content {
+    display: flex;
+    margin-top: 100px; /* adjust for navbar if needed */
+  }
+  
+  /* === Sidebar === */
+ /* Sidebar container */
+.service-sidebar {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    margin-top: 100px;
+    width: 220px;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .service-sidebar li {
+    margin: 5px 0;
+  }
+  
+  .service-sidebar .parent-link {
+    display: block;
+    font-weight: bold;
+    color: #0a2740;
+    text-decoration: none;
+    padding: 8px 10px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .service-sidebar .submenu {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 20px;
+    display: block; /* hidden by default */
+  }
+  
+  .service-sidebar .submenu li a {
+    display: block;
+    padding: 5px 10px;
+    color: #0a2740;
+    text-decoration: none;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .service-sidebar .submenu li a.active {
+    font-weight: bold;
+    color: #FF6600;
+  }
+  
+  /* Show submenu when parent is open */
+  .service-sidebar .parent.open .submenu {
+    display: block;
+  }
+  
+  /* === Main Area === */
+  .service-category {
+    flex: 1;
+    padding: 40px;
+    
+  }
+  
+  /* === Parent View: Cards === */
+  #service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+  }
+  
+  .service-card {
+    text-align: center;
+    padding: 30px 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: transform 0.2s;
+    cursor: pointer;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .service-card img {
+    max-width: 90px;
+    margin-bottom: 10px;
+  }
+  
+  .service-card p {
+    font-weight: 600;
+    color: #002147;
+  }
+  
+  /* === Child View: Content === */
+  #category-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #002147;
+    margin-bottom: 20px;
+  }
+  
+  #service-content blockquote::before {
+    content: "“";
+    font-size: 35px;
+    color: #F26F21;
+    position: absolute;
+    left: 0;
+    top: -5px;
+  }
+  
+  /* === Improved Service Content === */
+
+  #service-content {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 30px 35px;
+    margin-left: 300px;  /* sidebar width + a gap */
+    margin-top: 20px;
+    margin-right: 40px;
+    max-width: 90%;
+    margin-left: -0.5%;
+    box-shadow: 0 0 5px rgba(0,0,0,0.05);
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.7;
+  }
+  
+  #service-content h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #002147;
+    margin-bottom: 15px;
+  }
+  
+  #service-content blockquote {
+    border-left: 4px solid #F26F21;
+    padding-left: 15px;
+    margin: 0 0 20px 0;
+    color: #F26F21;
+    font-style: italic;
+    font-size: 16px;
+  }
+  
+  #service-content p {
+    font-size: 15px;
+    color: #333;
+    margin: 10px 0 12px;
+  }
+  
+  
+
+
+  

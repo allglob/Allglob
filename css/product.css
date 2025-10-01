@@ -1,0 +1,145 @@
+
+/* ======= Sidebar ======= */
+#sidebar {
+    position: fixed;
+    top: 150px; /* Adjust if your navbar is taller */
+    left: 0;
+    width: 220px;
+    height: calc(100% - 100px);
+    background: #fff;
+    padding: 20px 30px;
+    border-right: 1px solid #ddd;
+  }
+  
+  #sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  #sidebar li {
+    margin-bottom: 20px;
+  }
+  
+  #sidebar a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-weight: 500;
+    border-bottom: 1px solid #ddd;
+    display: block;
+    padding-bottom: 8px;
+    transition: all 0.2s ease;
+  }
+  
+  #sidebar a:hover {
+    color: #0d6efd;
+    border-color: #0d6efd;
+  }
+  #sidebar a.active {
+    color: #0d6efd;
+    border-color: #0d6efd;
+    font-weight: 600;
+  }
+  
+  /* ======= Main Product Area ======= */
+  .product-category {
+    margin-left: 260px; /* space for sidebar */
+    padding: 40px;
+  }
+  
+  #category-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+  }
+  
+  /* ======= Product Grid ======= */
+  .products-page {
+    margin-top:100px ;
+  }
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);  
+    gap: 30px;
+  }
+  
+  .product-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+    background: #fff;
+    transition: box-shadow 0.2s;
+  }
+  
+  .product-card img {
+    width: 300px;       /* fixed width */
+    height: 300px;      /* fixed height */
+    object-fit: contain; /* keep aspect ratio, add whitespace if needed */
+    display: block;
+    margin: 0 auto;     /* center horizontally */
+  }
+  
+  .product-card p {
+    margin-top: 15px;
+    font-weight: 600;
+    font-size: 15px;
+  }
+  
+  .product-card:hover {
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  }
+
+  .private-label-description {
+    background: white;
+    padding: 30px;
+    width: 900px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    line-height: 1.6;
+    border-radius: 8px;
+  }
+  
+  .private-label-description h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #120341;
+  }
+
+  .nav-link.active {
+    color: #0d6efd;
+    font-weight: 600;
+  }
+  
+  @media (max-width: 768px) {
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);  
+    }
+    .product-card img {
+      width: 200px;       /* fixed width */
+      height: 200px;      /* fixed height */
+      object-fit: contain; /* keep aspect ratio, add whitespace if needed */
+      display: block;
+      margin: 0 auto;     /* center horizontally */
+    }
+    .private-label-description {
+      background: white;
+      padding: 20px;
+      width: 250px;
+      border: 1px solid #ddd;
+      font-size: 12px;
+      line-height: 1.6;
+      border-radius: 8px;
+    }
+    #sidebar {
+      position: fixed;
+      top: 100px; /* Adjust if your navbar is taller */
+      left: 0;
+      width: 160px;
+      height: calc(100% - 100px);
+      background: #fff;
+      padding: 20px 30px;
+      border-right: 1px solid #ddd;
+    }
+  }
